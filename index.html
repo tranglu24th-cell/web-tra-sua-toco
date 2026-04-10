@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TocoToco Professional - Milk Tea Shop</title>
+    
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animate.css CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HOME VIEW -->
+    <div id="home-view">
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-0">
+            <div class="container">
+                <a class="navbar-brand navbar-brand-custom animate__animated animate__fadeInDown" href="#">TOCO</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item"><a class="nav-link active fw-bold px-3" href="#">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold px-3" href="#about">Giới thiệu</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold px-3" href="#products">Sản phẩm</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold px-3" href="#">Cửa hàng</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-bold px-3" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">Khác</a>
+                            <ul class="dropdown-menu border-0 shadow-sm">
+                                <li><a class="dropdown-item" href="#">Khuyến mãi</a></li>
+                                <li><a class="dropdown-item" href="#">Tuyển dụng</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Liên hệ</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item ms-lg-3 d-flex align-items-center">
+                            <!-- Hidden Admin Trigger -->
+                            <button class="btn btn-link text-decoration-none text-muted opacity-25 admin-trigger p-0 me-3 nav-to-admin" title="Quản trị">
+                                <i class="fas fa-cog fa-xs"></i>
+                            </button>
+                            <a href="#" class="btn btn-tea">
+                                <i class="fas fa-shopping-cart me-2"></i> Giỏ hàng
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Carousel -->
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="5000">
+                    <img src="https://picsum.photos/seed/hero1/1920/800" class="d-block w-100" alt="Banner 1">
+                    <div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start">
+                        <div class="container">
+                            <h1 class="display-2 fw-bold text-white mb-4 animate__animated animate__zoomIn">
+                                Trà Sữa <span class="text-tea">Tươi Sạch</span> <br> Mỗi Ngày
+                            </h1>
+                            <p class="lead text-white mb-5 animate__animated animate__fadeInUp">
+                                Khám phá hương vị trà sữa đậm đà từ những lá trà tươi ngon nhất được tuyển chọn kỹ lưỡng.
+                            </p>
+                            <a href="#products" class="btn btn-tea btn-lg animate__animated animate__zoomIn">Xem ngay</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="5000">
+                    <img src="https://picsum.photos/seed/hero2/1920/800" class="d-block w-100" alt="Banner 2">
+                    <div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start">
+                        <div class="container">
+                            <h1 class="display-2 fw-bold text-white mb-4 animate__animated animate__zoomIn">
+                                Hương Vị <span class="text-tea">Độc Đáo</span> <br> Khó Cưỡng
+                            </h1>
+                            <p class="lead text-white mb-5 animate__animated animate__fadeInUp">
+                                Sự kết hợp hoàn hảo giữa trà, sữa và các loại topping đa dạng mang đến trải nghiệm tuyệt vời.
+                            </p>
+                            <a href="#products" class="btn btn-tea btn-lg">Xem ngay</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- About Section -->
+        <section id="about" class="py-5 bg-light">
+            <div class="container py-5">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-5 mb-lg-0 wow fadeInLeft">
+                        <div class="about-img-grid">
+                            <div class="about-img-item"><img src="https://picsum.photos/seed/about1/600/800" alt="About 1"></div>
+                            <div class="about-img-item"><img src="https://picsum.photos/seed/about2/400/400" alt="About 2"></div>
+                            <div class="about-img-item"><img src="https://picsum.photos/seed/about3/400/400" alt="About 3"></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 ps-lg-5 wow fadeInRight">
+                        <h6 class="text-tea text-uppercase fw-bold mb-3">Về chúng tôi</h6>
+                        <h2 class="display-5 fw-bold mb-4">Hành Trình <span class="text-tea">Tạo Nên</span> <br> Ly Trà Sữa Hoàn Hảo</h2>
+                        <p class="text-muted mb-4">
+                            Bắt đầu từ một cửa hàng nhỏ vào năm 2015, TocoToco đã không ngừng nỗ lực để mang đến những ly trà sữa chất lượng nhất cho khách hàng.
+                        </p>
+                        <div class="row g-4">
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center">
+                                    <div class="bg-tea text-white rounded-circle p-3 me-3"><i class="fas fa-leaf fa-2x"></i></div>
+                                    <div><h5 class="mb-0">Tươi Sạch</h5><small class="text-muted">Nguyên liệu tự nhiên</small></div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center">
+                                    <div class="bg-tea text-white rounded-circle p-3 me-3"><i class="fas fa-award fa-2x"></i></div>
+                                    <div><h5 class="mb-0">Chất Lượng</h5><small class="text-muted">Đạt chuẩn quốc tế</small></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="py-5">
+            <div class="container py-5">
+                <div class="text-center mb-5 wow fadeInUp">
+                    <h6 class="text-tea text-uppercase fw-bold mb-3">Thực đơn của chúng tôi</h6>
+                    <h2 class="display-5 fw-bold">Sản Phẩm <span class="text-tea">Nổi Bật</span></h2>
+                </div>
+                <div class="row g-4" id="product-list">
+                    <!-- Products will be rendered here by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer-custom py-5">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-lg-3 col-md-6">
+                        <a href="#" class="footer-logo mb-4 d-inline-block">TOCO</a>
+                        <p class="text-muted mb-4">Hệ thống trà sữa hàng đầu Việt Nam với hơn 200 cửa hàng trên toàn quốc.</p>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Chính sách</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="footer-link">Chính sách giao hàng</a></li>
+                            <li><a href="#" class="footer-link">Chính sách bảo mật</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Liên kết</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="footer-link nav-to-home">Trang chủ</a></li>
+                            <li><a href="#about" class="footer-link">Giới thiệu</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Đăng ký nhận tin</h5>
+                        <form class="newsletter-form">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Email của bạn" required>
+                                <button class="btn btn-newsletter" type="submit">Gửi</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <hr class="my-5 border-secondary opacity-25">
+                <div class="text-center text-muted small">
+                    © 2026 TocoToco Professional. All rights reserved. Designed with ❤️ for <span class="admin-trigger nav-to-admin">Milk Tea Lovers</span>.
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ADMIN VIEW -->
+    <div id="admin-view" class="d-none">
+        <!-- Login View -->
+        <div id="login-view" class="login-container">
+            <div class="card login-card animate__animated animate__zoomIn">
+                <div class="card-body text-center">
+                    <div class="login-icon-wrapper">
+                        <i class="fas fa-user-shield fa-2x"></i>
+                    </div>
+                    <h3 class="fw-bold mb-4">Admin Login</h3>
+                    <form id="login-form">
+                        <div class="mb-3 text-start">
+                            <label class="form-label small fw-bold">Username</label>
+                            <input type="text" name="username" class="form-control rounded-pill px-4" placeholder="admin" required>
+                        </div>
+                        <div class="mb-4 text-start">
+                            <label class="form-label small fw-bold">Password</label>
+                            <input type="password" name="password" class="form-control rounded-pill px-4" placeholder="••••••" required>
+                        </div>
+                        <button type="submit" class="btn btn-tea w-100 rounded-pill py-2 fw-bold mb-3">Đăng nhập</button>
+                        <button type="button" class="btn btn-link text-muted text-decoration-none small nav-to-home">Quay lại trang chủ</button>
+                    </form>
+                </div>
+            </div>
+        </div> 
+
+        <!-- Dashboard View -->
+        <div id="dashboard-view" class="d-flex d-none">
+            <!-- Sidebar -->
+            <div class="admin-sidebar shadow">
+                <div class="p-4 text-center">
+                    <h3 class="text-tea fw-bold mb-0">TOCO ADMIN</h3>
+                    <small class="text-muted">Quản lý cửa hàng</small>
+                </div>
+                <div class="mt-4">
+                    <a href="#" class="sidebar-link active"><i class="fas fa-tachometer-alt me-2"></i> Tổng quan</a>
+                    <a href="#" class="sidebar-link"><i class="fas fa-box me-2"></i> Sản phẩm</a>
+                    <div class="mt-5 px-3">
+                        <button class="btn btn-outline-light w-100 rounded-pill mb-2 nav-to-home">
+                            <i class="fas fa-arrow-left me-2"></i> Quay lại Web
+                        </button>
+                        <button id="btn-logout" class="btn btn-danger w-100 rounded-pill">
+                            <i class="fas fa-sign-out-alt me-2"></i> Đăng xuất
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="flex-grow-1 bg-light p-4 p-md-5 position-relative">
+                <div class="d-flex justify-content-between align-items-center mb-5">
+                    <h2 class="fw-bold">Dashboard</h2>
+                    <div class="text-muted">Chào mừng trở lại, Admin!</div>
+                </div>
+
+                <div class="row mb-5">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="small-box bg-info-custom">
+                            <div class="inner"><h3>150</h3><p>Tổng đơn hàng</p></div>
+                            <div class="icon"><i class="fas fa-shopping-bag"></i></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="small-box bg-success-custom">
+                            <div class="inner"><h3>5.2M</h3><p>Doanh thu (VNĐ)</p></div>
+                            <div class="icon"><i class="fas fa-chart-line"></i></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="small-box bg-danger-custom">
+                            <div class="inner"><h3>3</h3><p>Hết hàng</p></div>
+                            <div class="icon"><i class="fas fa-exclamation-triangle"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <!-- Form -->
+                    <div class="col-lg-4">
+                        <div class="card admin-card">
+                            <div id="form-title" class="admin-card-header">Thêm món mới</div>
+                            <div class="card-body p-4">
+                                <form id="product-form">
+                                    <div class="mb-3">
+                                        <label class="form-label small fw-bold">Tên món</label>
+                                        <input type="text" name="name" class="form-control" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label small fw-bold">Giá tiền (VNĐ)</label>
+                                        <input type="number" name="price" class="form-control" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label small fw-bold">Loại sản phẩm</label>
+                                        <select name="category" class="form-select">
+                                            <option>Trà sữa</option>
+                                            <option>Trà trái cây</option>
+                                            <option>Đồ ăn vặt</option>
+                                        </select>
+                                    </div>
+                                    <div class="mb-4">
+                                        <label class="form-label small fw-bold">Link ảnh</label>
+                                        <input type="text" name="image" class="form-control" placeholder="https://..." required>
+                                    </div>
+                                    <button type="submit" id="btn-save-product" class="btn btn-tea w-100">Lưu sản phẩm</button>
+                                    <button type="button" id="btn-cancel-edit" class="btn btn-link w-100 mt-2 text-muted d-none">Hủy bỏ</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Table -->
+                    <div class="col-lg-8">
+                        <div class="card admin-card">
+                            <div class="admin-card-header d-flex justify-content-between align-items-center">
+                                <span>Danh sách sản phẩm</span>
+                                <span id="admin-product-count" class="badge bg-tea">0 món</span>
+                            </div>
+                            <div class="card-body p-0">
+                                <div class="table-responsive">
+                                    <table class="table table-hover align-middle mb-0">
+                                        <thead class="table-light">
+                                            <tr>
+                                                <th class="ps-4">Ảnh</th>
+                                                <th>Tên món</th>
+                                                <th>Giá</th>
+                                                <th>Loại</th>
+                                                <th class="text-end pe-4">Thao tác</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="admin-product-table">
+                                            <!-- Products will be rendered here by JS -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
